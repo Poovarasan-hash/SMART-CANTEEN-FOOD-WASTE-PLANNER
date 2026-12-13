@@ -1,0 +1,226 @@
+{
+  "executed_at": "2026-12-13T18:33:17",
+  "model_version": "demand_model_v1",
+  "selected_model_name": "RandomForest_CensoringAware",
+  "all_acceptance_tests_passed": true,
+  "results": [
+    {
+      "test_id": "AT-01",
+      "condition": "A best-selling item sells out early",
+      "expected_evidence": "Model cannot assume observed sales equal unconstrained demand.",
+      "passed": true,
+      "checks": {
+        "observed_sales_not_fabricated": true,
+        "unconstrained_demand_gt_observed_sales": true,
+        "censoring_aware_pred_gt_naive_observed": true
+      },
+      "metrics": {
+        "bestseller_items": [
+          "VEG_THALI",
+          "SAMOSA_PLATE",
+          "IDLI_VADA"
+        ],
+        "censored_bestseller_rows": 70,
+        "mean_observed_sold": 124.64,
+        "mean_est_unconstrained": 171.14,
+        "mean_naive_observed_pred": 120.87,
+        "mean_censoring_aware_pred_p50": 156.31
+      },
+      "sample_rows": [
+        {
+          "service_date": "2026-09-01",
+          "item_id": "IDLI_VADA",
+          "units_prepared": 109,
+          "units_sold": 109,
+          "sellout_progress_pct": 0.8,
+          "estimated_unconstrained_demand": 148,
+          "naive_observed_pred": 95.8,
+          "pred_p50": 118.3
+        },
+        {
+          "service_date": "2026-09-01",
+          "item_id": "VEG_THALI",
+          "units_prepared": 140,
+          "units_sold": 140,
+          "sellout_progress_pct": 0.71,
+          "estimated_unconstrained_demand": 200,
+          "naive_observed_pred": 136.1,
+          "pred_p50": 182.4
+        },
+        {
+          "service_date": "2026-09-01",
+          "item_id": "SAMOSA_PLATE",
+          "units_prepared": 117,
+          "units_sold": 117,
+          "sellout_progress_pct": 0.84,
+          "estimated_unconstrained_demand": 155,
+          "naive_observed_pred": 121.5,
+          "pred_p50": 161.6
+        },
+        {
+          "service_date": "2026-09-02",
+          "item_id": "IDLI_VADA",
+          "units_prepared": 113,
+          "units_sold": 113,
+          "sellout_progress_pct": 0.95,
+          "estimated_unconstrained_demand": 142,
+          "naive_observed_pred": 115.3,
+          "pred_p50": 142.0
+        },
+        {
+          "service_date": "2026-09-02",
+          "item_id": "VEG_THALI",
+          "units_prepared": 136,
+          "units_sold": 136,
+          "sellout_progress_pct": 0.9,
+          "estimated_unconstrained_demand": 175,
+          "naive_observed_pred": 125.7,
+          "pred_p50": 154.9
+        },
+        {
+          "service_date": "2026-09-02",
+          "item_id": "SAMOSA_PLATE",
+          "units_prepared": 119,
+          "units_sold": 119,
+          "sellout_progress_pct": 0.92,
+          "estimated_unconstrained_demand": 151,
+          "naive_observed_pred": 118.8,
+          "pred_p50": 152.2
+        }
+      ]
+    },
+    {
+      "test_id": "AT-02",
+      "condition": "One planned event is cancelled",
+      "expected_evidence": "New prep advice responds to the changed event feature.",
+      "passed": true,
+      "target_date": "2026-10-15",
+      "metrics": {
+        "total_pred_with_event": 920.6,
+        "total_pred_cancelled": 894.0,
+        "total_prep_qty_with_event": 962,
+        "total_prep_qty_cancelled": 932,
+        "net_prep_reduction_units": 30
+      },
+      "per_item_comparison": [
+        {
+          "item_id": "IDLI_VADA",
+          "meal_slot": "Breakfast",
+          "pred_p50_event": 158.1,
+          "recommended_prep_qty_event": 165,
+          "pred_p50_cancelled": 151.8,
+          "recommended_prep_qty_cancelled": 158,
+          "forecast_delta": -6.3,
+          "prep_qty_delta": -7
+        },
+        {
+          "item_id": "MASALA_DOSA",
+          "meal_slot": "Breakfast",
+          "pred_p50_event": 107.1,
+          "recommended_prep_qty_event": 112,
+          "pred_p50_cancelled": 100.4,
+          "recommended_prep_qty_cancelled": 105,
+          "forecast_delta": -6.7,
+          "prep_qty_delta": -7
+        },
+        {
+          "item_id": "CHICKEN_BIRYANI",
+          "meal_slot": "Lunch",
+          "pred_p50_event": 89.9,
+          "recommended_prep_qty_event": 84,
+          "pred_p50_cancelled": 89.1,
+          "recommended_prep_qty_cancelled": 84,
+          "forecast_delta": -0.8,
+          "prep_qty_delta": 0
+        },
+        {
+          "item_id": "PANEER_BOWL",
+          "meal_slot": "Lunch",
+          "pred_p50_event": 87.3,
+          "recommended_prep_qty_event": 82,
+          "pred_p50_cancelled": 87.4,
+          "recommended_prep_qty_cancelled": 83,
+          "forecast_delta": 0.1,
+          "prep_qty_delta": 1
+        },
+        {
+          "item_id": "VEG_THALI",
+          "meal_slot": "Lunch",
+          "pred_p50_event": 162.5,
+          "recommended_prep_qty_event": 169,
+          "pred_p50_cancelled": 167.5,
+          "recommended_prep_qty_cancelled": 174,
+          "forecast_delta": 5.0,
+          "prep_qty_delta": 5
+        },
+        {
+          "item_id": "COLD_COFFEE",
+          "meal_slot": "Snacks",
+          "pred_p50_event": 120.3,
+          "recommended_prep_qty_event": 147,
+          "pred_p50_cancelled": 109.0,
+          "recommended_prep_qty_cancelled": 130,
+          "forecast_delta": -11.3,
+          "prep_qty_delta": -17
+        },
+        {
+          "item_id": "FRUIT_SALAD",
+          "meal_slot": "Snacks",
+          "pred_p50_event": 68.3,
+          "recommended_prep_qty_event": 62,
+          "pred_p50_cancelled": 61.5,
+          "recommended_prep_qty_cancelled": 56,
+          "forecast_delta": -6.8,
+          "prep_qty_delta": -6
+        },
+        {
+          "item_id": "SAMOSA_PLATE",
+          "meal_slot": "Snacks",
+          "pred_p50_event": 127.1,
+          "recommended_prep_qty_event": 141,
+          "pred_p50_cancelled": 127.3,
+          "recommended_prep_qty_cancelled": 142,
+          "forecast_delta": 0.2,
+          "prep_qty_delta": 1
+        }
+      ]
+    },
+    {
+      "test_id": "AT-03",
+      "condition": "Mentor changes shortage penalty",
+      "expected_evidence": "Show impact on quantity and expected cost trade-off.",
+      "passed": true,
+      "target_date": "2026-10-13",
+      "sweep_summary": [
+        {
+          "shortage_multiplier": 0.5,
+          "mean_critical_fractile": 0.3908,
+          "total_recommended_prep_qty": 822,
+          "total_expected_waste_units": 71.68,
+          "total_expected_shortage_units": 139.18,
+          "total_expected_waste_cost": 2024.82,
+          "total_expected_shortage_cost": 2886.18
+        },
+        {
+          "shortage_multiplier": 1.0,
+          "mean_critical_fractile": 0.5516,
+          "total_recommended_prep_qty": 925,
+          "total_expected_waste_units": 120.41,
+          "total_expected_shortage_units": 84.91,
+          "total_expected_waste_cost": 3595.15,
+          "total_expected_shortage_cost": 3550.74
+        },
+        {
+          "shortage_multiplier": 2.0,
+          "mean_critical_fractile": 0.7037,
+          "total_recommended_prep_qty": 1024,
+          "total_expected_waste_units": 182.39,
+          "total_expected_shortage_units": 47.89,
+          "total_expected_waste_cost": 5781.17,
+          "total_expected_shortage_cost": 3975.31
+        }
+      ],
+      "figure_path": "E:\\SMART CANTEEN FOOD WASTE PLANNER.1\\reports\\figures\\fig6_shortage_penalty_tradeoff.png"
+    }
+  ]
+}

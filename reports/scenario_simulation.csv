@@ -1,0 +1,5 @@
+policy,services_evaluated,total_prepared_units,total_demand_units,total_waste_units,total_lost_sales_units,total_waste_cost,total_lost_sales_cost,total_penalty_cost,service_fill_rate_pct,stockout_item_services,savings_vs_baseline,savings_vs_baseline_pct
+1. Rolling Baseline Mean,56,5567,5616,670.0,719.0,25530.0,28520.0,54050.0,87.2,29,0.0,0.0
+2. Low-Waste Conservative (P25),56,4132,5616,138.0,1622.0,5158.0,62470.0,67628.0,71.12,43,-13578.0,-25.12
+3. Cost-Optimal Censoring-Aware ML,56,5599,5616,601.0,618.0,17309.0,26454.0,43763.0,89.0,30,10287.0,19.03
+0. Historical Actual Practice (Ref),56,4978,5616,468.0,1106.0,21323.0,40552.0,61875.0,80.31,30,-7825.0,-14.48

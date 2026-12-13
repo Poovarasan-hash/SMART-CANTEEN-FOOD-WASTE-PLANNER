@@ -1,0 +1,9 @@
+item_id,item_name,meal_slot,holdout_services,actual_mean,baseline_MAE,model_MAE,interval_coverage_pct
+CHICKEN_BIRYANI,Chicken Dum Biryani,Lunch,7,66.0,24.1,22.64,85.71
+COLD_COFFEE,Chilled Cold Coffee (Bottled),Snacks,7,85.29,28.59,18.04,100.0
+FRUIT_SALAD,Fresh Cut Fruit Cup,Snacks,7,49.29,15.77,16.39,100.0
+IDLI_VADA,Idli-Vada Combo,Breakfast,7,107.57,35.47,26.74,85.71
+MASALA_DOSA,Masala Dosa,Breakfast,7,104.14,11.27,27.31,85.71
+PANEER_BOWL,Paneer Makhani Rice Bowl,Lunch,7,72.86,17.14,9.16,100.0
+SAMOSA_PLATE,Samosa Plate (2 pcs),Snacks,7,157.43,21.6,16.7,85.71
+VEG_THALI,Mini Veg Thali,Lunch,7,159.71,44.43,36.27,42.86

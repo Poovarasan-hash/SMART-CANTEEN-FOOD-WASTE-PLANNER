@@ -1,0 +1,10 @@
+service_date,meal_slot,item_id,observed_sold,sellout_progress_pct,observed_unserved_spot_count,spot_estimated_total_demand,observer_id,observation_method
+2026-09-12,Breakfast,MASALA_DOSA,55,0.75,18,73,STUDENT_ENUMERATOR_01,Counter tally during final 45 mins after stock-out
+2026-09-12,Lunch,VEG_THALI,96,0.68,46,142,STUDENT_ENUMERATOR_01,Counter tally during final 45 mins after stock-out
+2026-09-12,Lunch,PANEER_BOWL,41,0.55,54,95,STUDENT_ENUMERATOR_01,Counter tally during final 45 mins after stock-out
+2026-09-12,Lunch,CHICKEN_BIRYANI,60,0.68,28,88,STUDENT_ENUMERATOR_01,Counter tally during final 45 mins after stock-out
+2026-09-12,Snacks,SAMOSA_PLATE,84,0.55,99,183,STUDENT_ENUMERATOR_01,Counter tally during final 45 mins after stock-out
+2026-09-26,Breakfast,MASALA_DOSA,60,0.83,12,72,STUDENT_ENUMERATOR_01,Counter tally during final 45 mins after stock-out
+2026-09-26,Lunch,VEG_THALI,94,0.98,1,95,STUDENT_ENUMERATOR_01,Counter tally during final 45 mins after stock-out
+2026-09-26,Lunch,CHICKEN_BIRYANI,58,0.99,1,59,STUDENT_ENUMERATOR_01,Counter tally during final 45 mins after stock-out
+2026-09-26,Snacks,COLD_COFFEE,47,0.56,37,84,STUDENT_ENUMERATOR_01,Counter tally during final 45 mins after stock-out

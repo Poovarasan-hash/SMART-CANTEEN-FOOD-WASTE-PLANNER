@@ -1,0 +1,50 @@
+service_date,day_of_week,day_type,event_flag,event_name,weather_condition,is_planned_closure
+2026-09-01,Tue,Weekday,0,None,Humid,0
+2026-09-02,Wed,Weekday,0,None,Humid,0
+2026-09-03,Thu,Weekday,0,None,Rainy,0
+2026-09-04,Fri,Weekday,0,None,Humid,0
+2026-09-05,Sat,EventDay,1,Freshers Orientation Fair,Clear,0
+2026-09-06,Sun,Weekend,0,None,Clear,0
+2026-09-07,Mon,Weekday,0,None,Humid,0
+2026-09-08,Tue,Weekday,0,None,Humid,0
+2026-09-09,Wed,EventDay,1,Annual Tech Symposium,Humid,0
+2026-09-10,Thu,EventDay,1,Annual Tech Symposium,Humid,0
+2026-09-11,Fri,Weekday,0,None,Clear,0
+2026-09-12,Sat,Weekend,0,None,Rainy,0
+2026-09-13,Sun,Weekend,0,None,Humid,0
+2026-09-14,Mon,Weekday,0,None,Clear,0
+2026-09-15,Tue,ExamDay,0,None,Rainy,0
+2026-09-16,Wed,ExamDay,0,None,Clear,0
+2026-09-17,Thu,ExamDay,0,None,Rainy,0
+2026-09-18,Fri,ExamDay,0,None,Clear,0
+2026-09-19,Sat,Closure,0,Unplanned Utility Maintenance Closure,Clear,1
+2026-09-20,Sun,Weekend,0,None,Rainy,0
+2026-09-21,Mon,ExamDay,0,None,Clear,0
+2026-09-22,Tue,Weekday,0,None,Humid,0
+2026-09-23,Wed,Weekday,0,None,Humid,0
+2026-09-24,Thu,Weekday,0,None,Clear,0
+2026-09-25,Fri,EventDay,1,Inter-College Cultural Fest,Humid,0
+2026-09-26,Sat,Weekend,0,None,Clear,0
+2026-09-27,Sun,Weekend,0,None,Rainy,0
+2026-09-28,Mon,Weekday,0,None,Clear,0
+2026-09-29,Tue,Weekday,0,None,Rainy,0
+2026-09-30,Wed,Weekday,0,None,Clear,0
+2026-10-01,Thu,Weekday,0,None,Rainy,0
+2026-10-02,Fri,Weekday,0,None,Clear,0
+2026-10-03,Sat,Weekend,0,None,Clear,0
+2026-10-04,Sun,Weekend,0,None,Rainy,0
+2026-10-05,Mon,Weekday,0,None,Humid,0
+2026-10-06,Tue,Weekday,0,None,Clear,0
+2026-10-07,Wed,Weekday,0,None,Humid,0
+2026-10-08,Thu,EventDay,1,Alumni & Industry Conclave,Humid,0
+2026-10-09,Fri,Weekday,0,None,Clear,0
+2026-10-10,Sat,Weekend,0,None,Humid,0
+2026-10-11,Sun,Weekend,0,None,Rainy,0
+2026-10-12,Mon,Weekday,0,None,Clear,0
+2026-10-13,Tue,Weekday,0,None,Humid,0
+2026-10-14,Wed,Weekday,0,None,Humid,0
+2026-10-15,Thu,EventDay,1,Regional Hackathon (Planned),Humid,0
+2026-10-16,Fri,Weekday,0,None,Clear,0
+2026-10-17,Sat,Weekend,0,None,Humid,0
+2026-10-18,Sun,Weekend,0,None,Clear,0
+2026-10-19,Mon,Weekday,0,None,Rainy,0

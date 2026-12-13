@@ -1,0 +1,6 @@
+model_name,censoring_aware,val_MAE,val_RMSE,val_WAPE_pct,holdout_MAE,holdout_RMSE,holdout_WAPE_pct,holdout_Bias
+RandomForest_CensoringAware,True,22.283,28.118,23.75,21.662,26.502,21.6,-5.174
+GBR_CensoringAware,True,23.697,30.502,25.25,23.206,27.736,23.14,-4.633
+Ridge_CensoringAware,True,28.716,32.493,30.6,23.696,27.662,23.63,-8.568
+SeasonalRollingBaseline,True,26.732,31.292,28.49,24.791,29.588,24.72,-0.881
+Naive_ObservedSales_GBR,False,29.493,35.111,31.43,31.204,37.518,31.12,-23.086

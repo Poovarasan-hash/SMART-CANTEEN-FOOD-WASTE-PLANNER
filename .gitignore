@@ -1,0 +1,13 @@
+# Virtual environments and local managed Python
+.venv/
+.uv_python/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Streamlit / OS
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db

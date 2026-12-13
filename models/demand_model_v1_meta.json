@@ -1,0 +1,36 @@
+{
+  "model_version": "demand_model_v1",
+  "selected_model_name": "RandomForest_CensoringAware",
+  "cqr_margin": 6.956,
+  "interval_coverage_pct": 85.71,
+  "per_item_sigma": {
+    "CHICKEN_BIRYANI": 30.14,
+    "COLD_COFFEE": 23.47,
+    "FRUIT_SALAD": 15.28,
+    "IDLI_VADA": 28.66,
+    "MASALA_DOSA": 27.16,
+    "PANEER_BOWL": 13.71,
+    "SAMOSA_PLATE": 37.71,
+    "VEG_THALI": 38.26
+  },
+  "split_counts": {
+    "train": 216,
+    "val": 56,
+    "holdout": 56
+  },
+  "feature_columns": [
+    "item_id",
+    "meal_slot",
+    "price_band",
+    "day_type",
+    "weather_condition",
+    "day_of_week",
+    "is_weekend",
+    "event_flag",
+    "item_lag1_demand",
+    "item_roll7_mean",
+    "item_roll7_std",
+    "item_dow_bucket_mean",
+    "item_censored_rate_lag7"
+  ]
+}

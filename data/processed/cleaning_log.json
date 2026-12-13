@@ -1,0 +1,45 @@
+{
+  "total_rows": 336,
+  "reconciled_exact_count": 334,
+  "reconciled_with_disposal_count": 1,
+  "mismatch_flagged_count": 1,
+  "censored_service_count": 168,
+  "censored_rate_pct": 50.0,
+  "closed_day_rows": 8,
+  "closed_dates": [
+    "2026-09-19"
+  ],
+  "spot_calibrated_uplift_factor": 1.45,
+  "missing_counts_before_cleaning": {
+    "leftover_units": 1
+  },
+  "cleaning_events": [
+    {
+      "step": "date_format_normalization",
+      "rows_affected": 1,
+      "rule": "Standardized to YYYY-MM-DD"
+    },
+    {
+      "step": "normalize_meal_slot",
+      "rows_affected": 1,
+      "rule": "Trim whitespace & canonical case"
+    },
+    {
+      "step": "normalize_price_band",
+      "rows_affected": 1,
+      "rule": "Trim whitespace & canonical case"
+    },
+    {
+      "step": "impute_missing_leftover",
+      "rows_affected": 1,
+      "rule": "leftover = max(0, prepared - sold - documented_disposal)"
+    },
+    {
+      "step": "apply_manual_closure_overrides_nfr03",
+      "rows_affected": 8,
+      "closed_dates": [
+        "2026-09-19"
+      ]
+    }
+  ]
+}

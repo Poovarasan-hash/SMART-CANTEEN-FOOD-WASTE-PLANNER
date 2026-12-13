@@ -1,0 +1,44 @@
+{
+  "dataset_name": "Campus Canteen Daily Prep & Sales Log (Synthetic + 2-Day Spot Counts)",
+  "project_code": "ML-05",
+  "license": "CC0-1.0 (Permitted Transparent Synthetic Dataset per SRS Section 05)",
+  "random_seed": 20261005,
+  "date_range": {
+    "start": "2026-09-01",
+    "end": "2026-10-12",
+    "total_days": 42,
+    "horizon_days": 7
+  },
+  "row_counts": {
+    "raw_daily_log_rows": 336,
+    "spot_count_observations": 9,
+    "calendar_days": 49,
+    "unique_items": 8
+  },
+  "minimum_schema_fields": [
+    "service_date",
+    "meal_slot",
+    "item_id",
+    "units_prepared",
+    "units_sold",
+    "leftover_units",
+    "price_band",
+    "event_flag",
+    "day_type"
+  ],
+  "special_documented_cases": {
+    "documented_disposal_row": 10,
+    "undocumented_reconciliation_mismatch_row": 25,
+    "missing_leftover_row": 42,
+    "schema_normalization_rows": [
+      5,
+      17
+    ],
+    "unusual_closure_date_nfr03": "2026-09-19",
+    "genuinely_surprising_demand_date_sec08": "2026-10-01",
+    "spot_count_dates": [
+      "2026-09-12",
+      "2026-09-26"
+    ]
+  }
+}
