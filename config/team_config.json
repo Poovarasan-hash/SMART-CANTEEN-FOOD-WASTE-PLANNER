@@ -1,0 +1,19 @@
+{
+  "project_code": "ML-05",
+  "project_title": "Smart Canteen Food Waste Planner",
+  "team_or_student_id": "TEAM-ML05-01 (Template - Update with Assigned ID)",
+  "mentor_name": "Assigned Mentor (Update before submission)",
+  "assigned_variant": "Campus Multi-Slot Synthetic + 2-Day Spot Count Calibration",
+  "currency_symbol": "INR",
+  "planning_horizon_days": 7,
+  "random_seed": 20261005,
+  "model_version": "demand_model_v1",
+  "spot_count_censoring_uplift": {
+    "default_censored_uplift_factor": 1.18,
+    "spot_count_calibrated": true
+  },
+  "food_safety_policy": {
+    "automated_food_safety_judgments_enabled": false,
+    "policy_note": "System enforces configured shelf-life and batch-cap rules only; no automated microbiological or food-safety decisions are made (SRS Section 04 & NFR-01)."
+  }
+}

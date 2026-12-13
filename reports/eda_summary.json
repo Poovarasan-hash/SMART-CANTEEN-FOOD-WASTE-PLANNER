@@ -1,0 +1,140 @@
+{
+  "active_service_rows": 328,
+  "closed_service_rows": 8,
+  "chronological_time_ordering_ok": true,
+  "missing_counts_before_cleaning": {
+    "leftover_units": 1
+  },
+  "outlier_count_iqr": 0,
+  "outliers_sample": [],
+  "leakage_audit_forbidden_columns": [
+    "accounted_units",
+    "documented_disposal_units",
+    "estimated_unconstrained_demand",
+    "is_censored",
+    "leftover_units",
+    "reconciliation_diff",
+    "sellout_progress_pct",
+    "units_prepared",
+    "units_sold"
+  ],
+  "item_summary": [
+    {
+      "item_id": "CHICKEN_BIRYANI",
+      "item_name": "Chicken Dum Biryani",
+      "meal_slot": "Lunch",
+      "price_band": "High",
+      "active_services": 41,
+      "avg_prepared": 72.71,
+      "avg_sold": 61.41,
+      "avg_leftover": 11.29,
+      "avg_est_demand": 73.41,
+      "std_est_demand": 27.8,
+      "censored_days": 19,
+      "censored_pct": 46.3
+    },
+    {
+      "item_id": "COLD_COFFEE",
+      "item_name": "Chilled Cold Coffee (Bottled)",
+      "meal_slot": "Snacks",
+      "price_band": "Medium",
+      "active_services": 41,
+      "avg_prepared": 73.44,
+      "avg_sold": 65.61,
+      "avg_leftover": 7.83,
+      "avg_est_demand": 82.44,
+      "std_est_demand": 33.81,
+      "censored_days": 23,
+      "censored_pct": 56.1
+    },
+    {
+      "item_id": "FRUIT_SALAD",
+      "item_name": "Fresh Cut Fruit Cup",
+      "meal_slot": "Snacks",
+      "price_band": "High",
+      "active_services": 41,
+      "avg_prepared": 49.0,
+      "avg_sold": 39.61,
+      "avg_leftover": 9.39,
+      "avg_est_demand": 45.85,
+      "std_est_demand": 22.08,
+      "censored_days": 13,
+      "censored_pct": 31.7
+    },
+    {
+      "item_id": "IDLI_VADA",
+      "item_name": "Idli-Vada Combo",
+      "meal_slot": "Breakfast",
+      "price_band": "Low",
+      "active_services": 41,
+      "avg_prepared": 105.02,
+      "avg_sold": 93.44,
+      "avg_leftover": 11.59,
+      "avg_est_demand": 113.73,
+      "std_est_demand": 47.59,
+      "censored_days": 20,
+      "censored_pct": 48.8
+    },
+    {
+      "item_id": "MASALA_DOSA",
+      "item_name": "Masala Dosa",
+      "meal_slot": "Breakfast",
+      "price_band": "Medium",
+      "active_services": 41,
+      "avg_prepared": 81.9,
+      "avg_sold": 77.24,
+      "avg_leftover": 4.59,
+      "avg_est_demand": 99.49,
+      "std_est_demand": 32.41,
+      "censored_days": 29,
+      "censored_pct": 70.7
+    },
+    {
+      "item_id": "PANEER_BOWL",
+      "item_name": "Paneer Makhani Rice Bowl",
+      "meal_slot": "Lunch",
+      "price_band": "High",
+      "active_services": 41,
+      "avg_prepared": 70.05,
+      "avg_sold": 57.2,
+      "avg_leftover": 12.85,
+      "avg_est_demand": 66.61,
+      "std_est_demand": 26.31,
+      "censored_days": 14,
+      "censored_pct": 34.1
+    },
+    {
+      "item_id": "SAMOSA_PLATE",
+      "item_name": "Samosa Plate (2 pcs)",
+      "meal_slot": "Snacks",
+      "price_band": "Low",
+      "active_services": 41,
+      "avg_prepared": 116.32,
+      "avg_sold": 110.71,
+      "avg_leftover": 5.71,
+      "avg_est_demand": 142.68,
+      "std_est_demand": 45.75,
+      "censored_days": 27,
+      "censored_pct": 65.9
+    },
+    {
+      "item_id": "VEG_THALI",
+      "item_name": "Mini Veg Thali",
+      "meal_slot": "Lunch",
+      "price_band": "Medium",
+      "active_services": 41,
+      "avg_prepared": 135.76,
+      "avg_sold": 121.46,
+      "avg_leftover": 14.29,
+      "avg_est_demand": 148.59,
+      "std_est_demand": 51.45,
+      "censored_days": 23,
+      "censored_pct": 56.1
+    }
+  ],
+  "figures": [
+    "E:\\SMART CANTEEN FOOD WASTE PLANNER.1\\reports\\figures\\fig1_daily_demand_censoring_timeline.png",
+    "E:\\SMART CANTEEN FOOD WASTE PLANNER.1\\reports\\figures\\fig2_item_waste_vs_censoring.png",
+    "E:\\SMART CANTEEN FOOD WASTE PLANNER.1\\reports\\figures\\fig3_demand_by_daytype_and_weather.png"
+  ]
+}

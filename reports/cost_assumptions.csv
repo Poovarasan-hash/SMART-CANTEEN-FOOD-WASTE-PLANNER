@@ -1,0 +1,9 @@
+item_id,item_name,meal_slot,unit_cost,selling_price,waste_penalty_per_unit,shortage_penalty_per_unit,shelf_life_slots,min_batch_prep,max_safe_prep,horizon_days,currency,shortage_multiplier,waste_multiplier
+IDLI_VADA,Idli-Vada Combo,Breakfast,18.0,35.0,18.0,24.0,1,20,220,7,INR,1.0,1.0
+MASALA_DOSA,Masala Dosa,Breakfast,25.0,50.0,25.0,32.0,1,15,180,7,INR,1.0,1.0
+VEG_THALI,Mini Veg Thali,Lunch,45.0,85.0,45.0,58.0,1,25,260,7,INR,1.0,1.0
+PANEER_BOWL,Paneer Makhani Rice Bowl,Lunch,68.0,120.0,68.0,52.0,1,10,140,7,INR,1.0,1.0
+CHICKEN_BIRYANI,Chicken Dum Biryani,Lunch,82.0,145.0,82.0,62.0,1,15,135,7,INR,1.0,1.0
+SAMOSA_PLATE,Samosa Plate (2 pcs),Snacks,12.0,28.0,12.0,22.0,1,20,240,7,INR,1.0,1.0
+COLD_COFFEE,Chilled Cold Coffee (Bottled),Snacks,22.0,50.0,8.0,30.0,3,10,180,7,INR,1.0,1.0
+FRUIT_SALAD,Fresh Cut Fruit Cup,Snacks,42.0,75.0,42.0,30.0,1,10,105,7,INR,1.0,1.0
