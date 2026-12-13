@@ -81,7 +81,12 @@ def load_app_context(paths: ProjectPaths | None = None) -> AppContext:
     items_df = load_item_cost_matrix(p)
     ledger_df = pd.read_csv(p.reconciled_ledger)
     calendar_df = pd.read_csv(p.event_calendar)
-    artifact = load_model_artifact(p)
+    try:
+        artifact = load_model_artifact(p)
+    except Exception:
+        run_full_pipeline(paths=p)
+        ledger_df = pd.read_csv(p.reconciled_ledger)
+        artifact = load_model_artifact(p)
     return AppContext(
         paths=p,
         team_cfg=team_cfg,
